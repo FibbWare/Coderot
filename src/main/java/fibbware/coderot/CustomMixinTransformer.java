@@ -52,8 +52,8 @@ public class CustomMixinTransformer implements IMixinTransformer{
             List<String> blacklist = List.of(
                 "net/minecraft/world/level/levelgen/material/MaterialSystem/getBand",
                 "net/minecraft/world/level/levelgen/structure/structures/MineshaftPieces$MineShaftCorridor/createChest",
-                "net/minecraft/world/level/levelgen/feature/trunkplacers/FancyTrunkPlacer/makeLimb",
-                "net/minecraft/world/level/levelgen/feature/trunkplacers/FancyTrunkPlacer/placeTrunk",
+                // "net/minecraft/world/level/levelgen/feature/trunkplacers/FancyTrunkPlacer/makeLimb",
+                // "net/minecraft/world/level/levelgen/feature/trunkplacers/FancyTrunkPlacer/placeTrunk",
                 "net/minecraft/world/level/levelgen/feature/stateproviders/NoiseProvider/getRandomState",
                 "net/minecraft/world/level/levelgen/structure/structures/RuinedPortalStructure/findGenerationPoint",
                 "net/minecraft/world/level/levelgen/structure/Structure/findValidGenerationPoint",

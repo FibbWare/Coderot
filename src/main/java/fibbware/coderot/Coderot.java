@@ -83,11 +83,11 @@ public class Coderot implements ModInitializer {
                 return Command.SINGLE_SUCCESS;
             }));
 
-            dispatcher.register(Commands.literal("coderot_set_mode_distance").executes(context -> {
-                ModeSelectHelper(context, "distance");
-                context.getSource().sendSuccess(() -> Component.literal("Set coderot mode to distance."), false);
-                return Command.SINGLE_SUCCESS;
-            }));
+//            dispatcher.register(Commands.literal("coderot_set_mode_distance").executes(context -> {
+//                ModeSelectHelper(context, "distance");
+//                context.getSource().sendSuccess(() -> Component.literal("Set coderot mode to distance."), false);
+//                return Command.SINGLE_SUCCESS;
+//            }));
         });
     }
 
