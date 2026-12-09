@@ -81,7 +81,9 @@ public class TimerRandom implements IRandomOffsetAlgorithm {
             Coderot.LOGGER.info("new random multRem: {}", multRem);
         }
     }
-
+    public static double[] getMults() {
+    	return new double[] {multAdd, multSub, multMul, multDiv, multRem};
+    }
     @Override
     public double OffsetAdd(double x) {
         CheckIfNeedsToChangeOffsets();
