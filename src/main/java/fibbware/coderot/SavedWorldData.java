@@ -12,8 +12,8 @@ public class SavedWorldData extends SavedData {
     public String corruptorMode = "none";
 
     // timer mode
-    public double timer_min = 0.9995;
-    public double timer_max = 1.0005;
+    public double timer_min = 0.99995;
+    public double timer_max = 1.00005;
     public long timer_period = 30000L;
 
     // distance mode

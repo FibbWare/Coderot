@@ -9,6 +9,7 @@ import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 
+
 public class DistanceRandom implements IRandomOffsetAlgorithm {
 
     public static double scale = 1;
@@ -35,6 +36,9 @@ public class DistanceRandom implements IRandomOffsetAlgorithm {
         var savedData = SavedWorldData.GetSavedWorldData(context.getSource().getServer());
         savedData.distance_scale = scale;
         savedData.setDirty();
+    }
+    public static double getMult() {
+    	return mult;
     }
 
     @Override
