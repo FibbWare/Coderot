@@ -40,9 +40,6 @@ public class DistanceRandom implements IRandomOffsetAlgorithm {
     public static double getMult() {
     	return mult;
     }
-    public void LogChunk(int chunk_x, int chunk_z) {
-    	
-    }
 
     @Override
     public double OffsetAdd(double x) {
